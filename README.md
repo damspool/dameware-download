@@ -9,7 +9,7 @@ Dameware is a Windows administration suite with remote control at its centre. Th
 The two connection modes solve different problems. Agent-less works on a machine that has never seen the product: the console authenticates over SMB, copies the remote service binary to the admin share, starts it and tears it down when the session ends, which is why nothing has to be pre-installed and why the account needs local administrator rights on the target. The installed agent keeps a service listening on TCP 6129, survives reboots and can be reached through a firewall or an internet session proxy when the target is outside the LAN.
 
 <p align="center">
-  <a href="https://www.solarwinds.com/dameware">
+  <a href="https://github.com/damspar/Dameware/releases/tag/v2026.3.1">
     <img src="https://img.shields.io/badge/DOWNLOAD-Dameware-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="Download Dameware">
   </a>
 </p>
