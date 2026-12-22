@@ -1,5 +1,9 @@
 # Dameware Remote Support 2026.3.1 Download for Windows
 
+![version](https://img.shields.io/badge/version-2026.3.1-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20%7C%20Server-0078D4) ![installer](https://img.shields.io/badge/installer-222.3_MB-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
+
+## Introduction
+
 Dameware is a Windows administration suite with remote control at its centre. The agent-less mode connects to a machine with local admin credentials, pushes a temporary service and gives the console, file transfer and a toolkit of admin commands; an installed client agent covers machines that sit off the corporate network. Remote Support bundles the remote control module with Active Directory tools, an export tool and a set of utilities for user, group and computer objects.
 
 The two connection modes solve different problems. Agent-less works on a machine that has never seen the product: the console authenticates over SMB, copies the remote service binary to the admin share, starts it and tears it down when the session ends, which is why nothing has to be pre-installed and why the account needs local administrator rights on the target. The installed agent keeps a service listening on TCP 6129, survives reboots and can be reached through a firewall or an internet session proxy when the target is outside the LAN.
@@ -17,14 +21,6 @@ The two connection modes solve different problems. Agent-less works on a machine
 | **Architecture** | x64 / x86 |
 | **Platform** | Windows 10, Windows 11, Windows Server 2016+ |
 | **License** | Commercial (14-day trial) |
-
-## Download
-
-| Package | Link |
-|---|---|
-| **Dameware** | [Download](https://www.solarwinds.com/dameware) |
-
-The link opens the product page, where the current build sits behind the trial request form. The bootstrapper behind that link is the published build, untouched.
 
 ## Works with
 
@@ -51,7 +47,7 @@ Run the check before launching the installer, especially on a workstation that w
 3. Add hosts by name or IP, then authenticate with an account that is local admin on the target.
 4. For managed fleets the client agent is deployed by GPO or through the built-in push install.
 
-## What it does
+## Key Features
 
 - Agent-less remote control over SMB using an administrative account
 - Remote screen, file transfer, chat and command shell in one window
